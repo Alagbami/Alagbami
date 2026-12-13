@@ -5,10 +5,7 @@
 <p align="center">
   Building software that connects real-world problems with practical digital solutions.
 </p>
-<p align="center">
-  <a href="https://adeleke-abiodun.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/Alagbami"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+
 
 ## 👨‍💻 About Me
 
@@ -62,12 +59,7 @@ Azure DevOps · CI/CD · IIS · Agora · Paystack
   <img src="https://streak-stats.demolab.com?user=Alagbami&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-## 🌍 Let's Connect
 
-- Portfolio: [adeleke-abiodun.netlify.app](https://adeleke-abiodun.netlify.app)
-- GitHub: [@Alagbami](https://github.com/Alagbami)
-
----
 
 <p align="center">
   <em>Technology is not just about writing code; it's about building solutions that make life and business better.</em>
