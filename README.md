@@ -49,16 +49,6 @@ SQL Server · PostgreSQL · MySQL · MongoDB · Neon · Drizzle ORM
 Azure DevOps · CI/CD · IIS · Agora · Paystack
 
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Alagbami&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alagbami&layout=compact&langs_count=4&theme=transparent&hide_border=true" alt="Top languages in public repositories" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Alagbami&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
 
 
 <p align="center">
